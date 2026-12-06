@@ -32,3 +32,7 @@ CLAUDE.local.md
 
 # Garmin's Personal API spec: keep a local copy for reference, but it is not ours to redistribute
 docs/garmin-personal-api.json
+
+# Host-specific ops scripts and Tailscale config backups (hostname, other services): local only
+deploy/restore-funnel.sh
+backups-serve-config/
